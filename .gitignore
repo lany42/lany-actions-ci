@@ -1,4 +1,5 @@
 mirrors.txt
+publishers.txt
 
 # Python-generated files
 __pycache__/

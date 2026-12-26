@@ -21,9 +21,11 @@ git ls-remote https://github.com/lany42/lany-actions-ci.git refs/heads/main
 The actions receive the mirror PAT and the registry key. A tag such as `v1`
 could be moved by anyone who can push to the mirror, but a commit SHA cannot.
 
-Repository settings are as before. Set the `MIRROR_ENABLED` and
-`REGISTRY_PUBLISH_ENABLED` variables, along with the `REPO_MIRROR` and
-`REGISTRY_ACCESS_TOKEN` Actions secrets.
+Each repository needs the `MIRROR_ENABLED` and `REGISTRY_PUBLISH_ENABLED`
+variables, along with the `REPO_MIRROR` and `REGISTRY_ACCESS_TOKEN` Actions
+secrets. For a repository that is not on GitHub yet, follow the
+[mirror runbook](docs/mirror-runbook.md), which also covers rotating both
+credentials.
 
 ### `.github/workflows/mirror.yml`
 
