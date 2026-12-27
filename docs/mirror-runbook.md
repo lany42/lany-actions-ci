@@ -58,8 +58,13 @@ workflow from, so origin must have everything before GitHub does.
 ### 2. Create the empty GitHub repository
 
 ```sh
-gh repo create lany42/REPOSITORY --public
+gh repo create lany42/REPOSITORY --public \
+  --description 'Mirror of https://git.colorized.life/REPOSITORY/' \
+  --homepage https://git.colorized.life/REPOSITORY/
 ```
+
+The description and homepage fill the repository's About section, so a
+visitor sees at once that this is a mirror and where the canonical home is.
 
 Leave it empty: no README, license or `.gitignore`. Anything GitHub adds
 would diverge from the canonical history.
